@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": 1,
- "app": "0.4.0",
+ "version": 2,
+ "app": "0.5.0",
  "common": "Бери от 1080p и от 50 кадров в секунду: при замедлении видео не будет дёргаться. Каждый кусок длиной от 4 секунд, без надписей, чужих эффектов и готового монтажа.",
  "kit": {
   "short": [
@@ -271,7 +271,357 @@
    "guide": {
     "url": "https://www.youtube.com/watch?v=n265pBBaYjw",
     "author": "Creator Fix"
-   }
+   },
+   "ready": true,
+   "engine": 2,
+   "topic": "Эдиты с машинами",
+   "fps": 25,
+   "clips": [
+    {
+     "id": "drift",
+     "name": "Ночной дрифт в дыму",
+     "file": "Ночной дрифт.mp4",
+     "author": "Videas",
+     "page": "https://www.pexels.com/video/drift-car-performing-in-the-night-35099114/",
+     "url": "https://videos.pexels.com/video-files/35099114/14869803_1440_2560_32fps.mp4",
+     "preview": "https://videos.pexels.com/video-files/35099114/14869801_720_1280_32fps.mp4",
+     "bytes": 12500000,
+     "start": 1,
+     "focus": "50% 50%"
+    },
+    {
+     "id": "burn",
+     "name": "Бёрнаут",
+     "file": "Бёрнаут.mp4",
+     "author": "Bubble Media",
+     "page": "https://www.pexels.com/video/burnout-27974758/",
+     "url": "https://videos.pexels.com/video-files/27974758/12279598_1920_1080_60fps.mp4",
+     "preview": "https://videos.pexels.com/video-files/27974758/12279597_1280_720_60fps.mp4",
+     "bytes": 29900000,
+     "start": 1,
+     "focus": "50% 50%"
+    },
+    {
+     "id": "sport",
+     "name": "Спорткар на ночной улице",
+     "file": "Спорткар.mp4",
+     "author": "Pexels",
+     "page": "https://www.pexels.com/video/sports-car-at-night-13795953/",
+     "url": "https://videos.pexels.com/video-files/13795953/13795953-hd_1920_1080_30fps.mp4",
+     "preview": "https://videos.pexels.com/video-files/13795953/13795953-hd_1280_720_30fps.mp4",
+     "bytes": 2200000,
+     "start": 0.3,
+     "focus": "50% 50%"
+    }
+   ],
+   "about": "Кадр меняется точно на ударе и слегка толкает вперёд.",
+   "hits": [
+    19,
+    38,
+    56,
+    75,
+    94,
+    113
+   ],
+   "tail": 30,
+   "shots": [
+    {
+     "clip": "drift",
+     "at": [
+      -1,
+      0
+     ],
+     "start": 2.4,
+     "zoom": 1.3,
+     "focus": "55% 54%"
+    },
+    {
+     "clip": "sport",
+     "at": [
+      0,
+      0
+     ],
+     "start": 0.8,
+     "zoom": 2.4,
+     "focus": "36% 66%"
+    },
+    {
+     "clip": "burn",
+     "at": [
+      1,
+      0
+     ],
+     "start": 7.4,
+     "zoom": 1.7,
+     "focus": "30% 62%"
+    },
+    {
+     "clip": "sport",
+     "at": [
+      2,
+      0
+     ],
+     "start": 1.6,
+     "zoom": 2.6,
+     "focus": "10% 92%"
+    },
+    {
+     "clip": "drift",
+     "at": [
+      3,
+      0
+     ],
+     "start": 4.2,
+     "zoom": 2.2,
+     "focus": "52% 55%"
+    },
+    {
+     "clip": "sport",
+     "at": [
+      4,
+      0
+     ],
+     "start": 2.6,
+     "zoom": 2.4,
+     "focus": "100% 78%"
+    },
+    {
+     "clip": "sport",
+     "at": [
+      5,
+      0
+     ],
+     "start": 0.8,
+     "zoom": 1
+    }
+   ],
+   "fx": [
+    {
+     "id": "punch",
+     "name": "Толчок",
+     "kind": "scale",
+     "prop": "scale",
+     "label": "Scale",
+     "keys": [
+      [
+       [
+        -1,
+        0
+       ],
+       100
+      ],
+      [
+       [
+        0,
+        -1
+       ],
+       100
+      ],
+      [
+       [
+        0,
+        0
+       ],
+       109
+      ],
+      [
+       [
+        0,
+        6
+       ],
+       100
+      ],
+      [
+       [
+        1,
+        -1
+       ],
+       100
+      ],
+      [
+       [
+        1,
+        0
+       ],
+       109
+      ],
+      [
+       [
+        1,
+        6
+       ],
+       100
+      ],
+      [
+       [
+        2,
+        -1
+       ],
+       100
+      ],
+      [
+       [
+        2,
+        0
+       ],
+       109
+      ],
+      [
+       [
+        2,
+        6
+       ],
+       100
+      ],
+      [
+       [
+        3,
+        -1
+       ],
+       100
+      ],
+      [
+       [
+        3,
+        0
+       ],
+       109
+      ],
+      [
+       [
+        3,
+        6
+       ],
+       100
+      ],
+      [
+       [
+        4,
+        -1
+       ],
+       100
+      ],
+      [
+       [
+        4,
+        0
+       ],
+       109
+      ],
+      [
+       [
+        4,
+        6
+       ],
+       100
+      ],
+      [
+       [
+        5,
+        -1
+       ],
+       100
+      ],
+      [
+       [
+        5,
+        0
+       ],
+       109
+      ],
+      [
+       [
+        5,
+        6
+       ],
+       100
+      ]
+     ],
+     "unit": "%"
+    }
+   ],
+   "kinds": {
+    "scale": {
+     "name": "Transform, Scale",
+     "text": "Кадр появляется чуть крупнее и сразу садится на место. Глаз чувствует толчок в бит.",
+     "where": "Effect > Distort > Transform."
+    },
+    "shot": {
+     "name": "Кадр",
+     "text": "Каждый кадр длится от удара до удара. Рядом стоят разные планы: общий, деталь, общий.",
+     "where": "Разрезать слой: Edit > Split Layer."
+    },
+    "marker": {
+     "name": "Маркеры",
+     "text": "Отмечают удары, чтобы склейки и ключи вставали точно в бит.",
+     "where": "Layer > Markers > Add Marker."
+    }
+   },
+   "steps": [
+    {
+     "title": "Отметь шесть ударов",
+     "layer": "music",
+     "how": [
+      "Создай композицию 1920×1080, 25 кадров в секунду, длиной {len}.",
+      "{track}",
+      "Выдели слой музыки и поставь маркеры на ударах: {b1}, {b2}, {b3}, {b4}, {b5} и {b6}. Команда: Layer > Markers > Add Marker."
+     ]
+    },
+    {
+     "title": "Разложи кадры от удара до удара",
+     "layer": "s1",
+     "how": [
+      "Склейки стоят на {c2}, {c3}, {c4}, {c5}, {c6} и {c7}.",
+      "Поставь ползунок на маркер и нажми {mod}+Shift+D: слой разрежется. Лишнюю половину удали.",
+      "Или подрежь слой до ползунка: {alt}+[ убирает начало, {alt}+] конец."
+     ]
+    },
+    {
+     "title": "Чередуй планы",
+     "layer": "s2",
+     "how": [
+      "После общего плана ставь деталь: фару, колесо, салон. Два похожих кадра подряд выглядят как ошибка.",
+      "Нет крупного кадра? Увеличь обычный через Scale: нажми S и поставь 200–250%. Исходник лучше брать в 4K.",
+      "Самый красивый кадр оставь на последний удар."
+     ]
+    },
+    {
+     "title": "Добавь толчок на склейке",
+     "layer": "punch",
+     "how": [
+      "Создай корректирующий слой над всеми кадрами: {mod}+{alt}+Y.",
+      "Добавь Effect > Distort > Transform и поставь ключи на Scale.",
+      "Значения в таблице: на ударе кадр крупнее, через несколько кадров обычный."
+     ],
+     "table": "punch"
+    },
+    {
+     "title": "Сгладь возврат",
+     "layer": "punch",
+     "how": [
+      "Выдели ключи 100% после ударов и нажми Shift+F9: масштаб мягко сядет на место.",
+      "Ключ за кадр до удара не сглаживай: толчок должен быть резким."
+     ],
+     "graph": true
+    },
+    {
+     "title": "Поставь звук на 2–3 склейки",
+     "layer": "music",
+     "how": [
+      "Возьми «Свуш короткий» из папки со звуками и поставь его самым громким местом на маркер.",
+      "Не ставь свуш на каждую склейку: выбери самые сильные удары."
+     ]
+    },
+    {
+     "title": "Собери свою версию",
+     "layer": "s7",
+     "how": [
+      "Возьми свои 6–8 кадров из списка внизу урока.",
+      "Посмотри ролик без звука: если ритм всё равно чувствуется, монтаж получился.",
+      "Отправь на экспорт: Composition > Add to Adobe Media Encoder Queue, формат H.264."
+     ]
+    }
+   ]
   },
   {
    "id": 3,
@@ -279,7 +629,293 @@
    "guide": {
     "url": "https://www.youtube.com/watch?v=WrCu2yR4rps",
     "author": "Keshav with velo"
-   }
+   },
+   "ready": true,
+   "engine": 2,
+   "topic": "Эдиты с машинами",
+   "fps": 25,
+   "clips": [
+    {
+     "id": "drift",
+     "name": "Ночной дрифт в дыму",
+     "file": "Ночной дрифт.mp4",
+     "author": "Videas",
+     "page": "https://www.pexels.com/video/drift-car-performing-in-the-night-35099114/",
+     "url": "https://videos.pexels.com/video-files/35099114/14869803_1440_2560_32fps.mp4",
+     "preview": "https://videos.pexels.com/video-files/35099114/14869801_720_1280_32fps.mp4",
+     "bytes": 12500000,
+     "start": 1,
+     "focus": "50% 50%"
+    },
+    {
+     "id": "burn",
+     "name": "Бёрнаут",
+     "file": "Бёрнаут.mp4",
+     "author": "Bubble Media",
+     "page": "https://www.pexels.com/video/burnout-27974758/",
+     "url": "https://videos.pexels.com/video-files/27974758/12279598_1920_1080_60fps.mp4",
+     "preview": "https://videos.pexels.com/video-files/27974758/12279597_1280_720_60fps.mp4",
+     "bytes": 29900000,
+     "start": 1,
+     "focus": "50% 50%"
+    },
+    {
+     "id": "sport",
+     "name": "Спорткар на ночной улице",
+     "file": "Спорткар.mp4",
+     "author": "Pexels",
+     "page": "https://www.pexels.com/video/sports-car-at-night-13795953/",
+     "url": "https://videos.pexels.com/video-files/13795953/13795953-hd_1920_1080_30fps.mp4",
+     "preview": "https://videos.pexels.com/video-files/13795953/13795953-hd_1280_720_30fps.mp4",
+     "bytes": 2200000,
+     "start": 0.3,
+     "focus": "50% 50%"
+    }
+   ],
+   "about": "Скорость идёт волной: медленно на ударе, быстро между ударами.",
+   "hits": [
+    31,
+    75,
+    119
+   ],
+   "tail": 34,
+   "shots": [
+    {
+     "clip": "burn",
+     "at": [
+      -1,
+      0
+     ],
+     "start": 14.2,
+     "zoom": 1.5,
+     "focus": "30% 62%"
+    },
+    {
+     "clip": "drift",
+     "at": [
+      0,
+      0.5
+     ],
+     "start": 1.2,
+     "zoom": 1.3,
+     "focus": "55% 54%"
+    },
+    {
+     "clip": "sport",
+     "at": [
+      1,
+      0.5
+     ],
+     "start": 0.8,
+     "zoom": 1
+    }
+   ],
+   "speed": [
+    [
+     [
+      -1,
+      0
+     ],
+     80
+    ],
+    [
+     [
+      -1,
+      0.5
+     ],
+     280
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     30
+    ],
+    [
+     [
+      0,
+      0.5
+     ],
+     300
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     30
+    ],
+    [
+     [
+      1,
+      0.5
+     ],
+     300
+    ],
+    [
+     [
+      2,
+      0
+     ],
+     30
+    ],
+    [
+     [
+      3,
+      0
+     ],
+     130
+    ]
+   ],
+   "fx": [
+    {
+     "id": "smear",
+     "name": "Корректирующий слой",
+     "kind": "force",
+     "prop": "force",
+     "label": "Shutter Angle",
+     "keys": [
+      [
+       [
+        -1,
+        0
+       ],
+       60
+      ],
+      [
+       [
+        -1,
+        0.5
+       ],
+       300
+      ],
+      [
+       [
+        0,
+        0
+       ],
+       0
+      ],
+      [
+       [
+        0,
+        0.5
+       ],
+       300
+      ],
+      [
+       [
+        1,
+        0
+       ],
+       0
+      ],
+      [
+       [
+        1,
+        0.5
+       ],
+       300
+      ],
+      [
+       [
+        2,
+        0
+       ],
+       0
+      ],
+      [
+       [
+        3,
+        0
+       ],
+       90
+      ]
+     ]
+    }
+   ],
+   "kinds": {
+    "force": {
+     "name": "CC Force Motion Blur",
+     "text": "Смазывает быстрые места, на медленных размытие уходит.",
+     "where": "Effect > Time > CC Force Motion Blur."
+    },
+    "shot": {
+     "name": "Time Remap",
+     "text": "Меняет скорость внутри клипа. Чем выше линия на графике, тем быстрее движение.",
+     "where": "Layer > Time > Enable Time Remapping."
+    },
+    "marker": {
+     "name": "Маркеры",
+     "text": "Отмечают удары, чтобы склейки и ключи вставали точно в бит.",
+     "where": "Layer > Markers > Add Marker."
+    }
+   },
+   "steps": [
+    {
+     "title": "Отметь три удара",
+     "layer": "music",
+     "how": [
+      "Создай композицию 1920×1080, 25 кадров в секунду, длиной {len}.",
+      "{track}",
+      "Выдели слой музыки и поставь маркеры на ударах: {b1}, {b2} и {b3}. Команда: Layer > Markers > Add Marker."
+     ]
+    },
+    {
+     "title": "Поставь склейки между ударами",
+     "layer": "s2",
+     "how": [
+      "Второй кадр начинается на {c2}, третий на {c3}: это середина пути между ударами.",
+      "Там скорость самая большая, поэтому склейку почти не видно.",
+      "Следи за направлением: если машина едет вправо, в следующем кадре движение тоже вправо."
+     ]
+    },
+    {
+     "title": "Расставь ключи скорости",
+     "layer": "s1",
+     "how": [
+      "Включи Time Remap у каждого клипа: {mod}+{alt}+T.",
+      "Поставь ключи на кадрах из таблицы и впиши значения."
+     ],
+     "remap": true
+    },
+    {
+     "title": "Сделай волну",
+     "layer": "s1",
+     "how": [
+      "Выдели все ключи и нажми F9.",
+      "Открой Graph Editor: Shift+F3. В меню графика выбери Edit Speed Graph.",
+      "Тяни ручки, пока не получится волна без острых углов: низ на ударе, верх между ударами."
+     ],
+     "graph": true
+    },
+    {
+     "title": "Убери дёрганье",
+     "layer": "s2",
+     "how": [
+      "Выдели клипы и включи Layer > Frame Blending > Pixel Motion.",
+      "Включи Enable Frame Blending вверху таймлайна, иначе эффекта не будет видно.",
+      "Если вокруг машины плывут пятна, выбери Frame Mix или возьми клип с 60 кадрами в секунду."
+     ]
+    },
+    {
+     "title": "Добавь смаз",
+     "layer": "smear",
+     "how": [
+      "Создай корректирующий слой: {mod}+{alt}+Y. Добавь Effect > Time > CC Force Motion Blur.",
+      "Ключи Shutter Angle: около 300 на быстрых местах, 0 на ударах."
+     ]
+    },
+    {
+     "title": "Собери свою версию",
+     "layer": "s3",
+     "how": [
+      "Возьми один длинный проезд и сделай волну на нём, без склеек. Потом добавь второй кадр.",
+      "Поставь «Свуш длинный» на быстрые места, тихо под музыку."
+     ]
+    }
+   ]
   },
   {
    "id": 4,
@@ -287,7 +923,346 @@
    "guide": {
     "url": "https://www.youtube.com/watch?v=3mpyLfgct60",
     "author": "AM Film"
-   }
+   },
+   "ready": true,
+   "engine": 2,
+   "topic": "Эдиты с машинами",
+   "fps": 25,
+   "clips": [
+    {
+     "id": "drift",
+     "name": "Ночной дрифт в дыму",
+     "file": "Ночной дрифт.mp4",
+     "author": "Videas",
+     "page": "https://www.pexels.com/video/drift-car-performing-in-the-night-35099114/",
+     "url": "https://videos.pexels.com/video-files/35099114/14869803_1440_2560_32fps.mp4",
+     "preview": "https://videos.pexels.com/video-files/35099114/14869801_720_1280_32fps.mp4",
+     "bytes": 12500000,
+     "start": 1,
+     "focus": "50% 50%"
+    },
+    {
+     "id": "burn",
+     "name": "Бёрнаут",
+     "file": "Бёрнаут.mp4",
+     "author": "Bubble Media",
+     "page": "https://www.pexels.com/video/burnout-27974758/",
+     "url": "https://videos.pexels.com/video-files/27974758/12279598_1920_1080_60fps.mp4",
+     "preview": "https://videos.pexels.com/video-files/27974758/12279597_1280_720_60fps.mp4",
+     "bytes": 29900000,
+     "start": 1,
+     "focus": "50% 50%"
+    },
+    {
+     "id": "sport",
+     "name": "Спорткар на ночной улице",
+     "file": "Спорткар.mp4",
+     "author": "Pexels",
+     "page": "https://www.pexels.com/video/sports-car-at-night-13795953/",
+     "url": "https://videos.pexels.com/video-files/13795953/13795953-hd_1920_1080_30fps.mp4",
+     "preview": "https://videos.pexels.com/video-files/13795953/13795953-hd_1280_720_30fps.mp4",
+     "bytes": 2200000,
+     "start": 0.3,
+     "focus": "50% 50%"
+    }
+   ],
+   "about": "Кадр уносится вбок, и на его месте уже следующий.",
+   "hits": [
+    38,
+    75,
+    113
+   ],
+   "tail": 34,
+   "shots": [
+    {
+     "clip": "drift",
+     "at": [
+      -1,
+      0
+     ],
+     "start": 1.8,
+     "zoom": 1.3,
+     "focus": "55% 54%"
+    },
+    {
+     "clip": "sport",
+     "at": [
+      0,
+      0
+     ],
+     "start": 0.8,
+     "zoom": 1.5,
+     "focus": "45% 70%"
+    },
+    {
+     "clip": "burn",
+     "at": [
+      1,
+      0
+     ],
+     "start": 7.2,
+     "zoom": 1.7,
+     "focus": "30% 62%"
+    },
+    {
+     "clip": "sport",
+     "at": [
+      2,
+      0
+     ],
+     "start": 2.2,
+     "zoom": 1
+    }
+   ],
+   "fx": [
+    {
+     "id": "smear",
+     "name": "Смаз",
+     "kind": "blur",
+     "prop": "blur",
+     "label": "Blur Length",
+     "keys": [
+      [
+       [
+        -1,
+        0
+       ],
+       0
+      ],
+      [
+       [
+        0,
+        -7
+       ],
+       0
+      ],
+      [
+       [
+        0,
+        0
+       ],
+       70
+      ],
+      [
+       [
+        0,
+        7
+       ],
+       0
+      ],
+      [
+       [
+        1,
+        -7
+       ],
+       0
+      ],
+      [
+       [
+        1,
+        0
+       ],
+       70
+      ],
+      [
+       [
+        1,
+        7
+       ],
+       0
+      ],
+      [
+       [
+        2,
+        -7
+       ],
+       0
+      ],
+      [
+       [
+        2,
+        0
+       ],
+       70
+      ],
+      [
+       [
+        2,
+        7
+       ],
+       0
+      ]
+     ]
+    },
+    {
+     "id": "move1",
+     "name": "Переход 1",
+     "kind": "move",
+     "prop": "position",
+     "label": "Position X",
+     "keys": [
+      [
+       [
+        0,
+        -7
+       ],
+       960
+      ],
+      [
+       [
+        0,
+        7
+       ],
+       -2880
+      ]
+     ],
+     "short": true
+    },
+    {
+     "id": "move2",
+     "name": "Переход 2",
+     "kind": "move",
+     "prop": "position",
+     "label": "Position X",
+     "keys": [
+      [
+       [
+        1,
+        -7
+       ],
+       960
+      ],
+      [
+       [
+        1,
+        7
+       ],
+       -2880
+      ]
+     ],
+     "short": true
+    },
+    {
+     "id": "move3",
+     "name": "Переход 3",
+     "kind": "move",
+     "prop": "position",
+     "label": "Position X",
+     "keys": [
+      [
+       [
+        2,
+        -7
+       ],
+       960
+      ],
+      [
+       [
+        2,
+        7
+       ],
+       -2880
+      ]
+     ],
+     "short": true
+    }
+   ],
+   "kinds": {
+    "move": {
+     "name": "Motion Tile и Transform",
+     "text": "Motion Tile достраивает отражённые копии кадра по бокам, Transform быстро прокручивает их. На середине пути под эффектом меняется кадр.",
+     "where": "Effect > Stylize > Motion Tile. Effect > Distort > Transform."
+    },
+    "blur": {
+     "name": "Directional Blur",
+     "text": "Смазывает кадр вдоль движения и прячет склейку.",
+     "where": "Effect > Blur & Sharpen > Directional Blur."
+    },
+    "shot": {
+     "name": "Кадр",
+     "text": "Склейка спрятана в середине перехода, в самом сильном смазе.",
+     "where": "Разрезать слой: Edit > Split Layer."
+    },
+    "marker": {
+     "name": "Маркеры",
+     "text": "Отмечают удары, чтобы склейки и ключи вставали точно в бит.",
+     "where": "Layer > Markers > Add Marker."
+    }
+   },
+   "steps": [
+    {
+     "title": "Отметь удары и поставь склейки",
+     "layer": "music",
+     "how": [
+      "Создай композицию 1920×1080, 25 кадров в секунду, длиной {len}.",
+      "{track}",
+      "Выдели слой музыки и поставь маркеры на ударах: {b1}, {b2} и {b3}. Команда: Layer > Markers > Add Marker.",
+      "Поставь четыре кадра встык: склейки ровно на маркерах."
+     ]
+    },
+    {
+     "title": "Подготовь слой перехода",
+     "layer": "move1",
+     "how": [
+      "Создай корректирующий слой над кадрами: {mod}+{alt}+Y. Назови его «Переход 1».",
+      "Подрежь его: начало за 7 кадров до первого удара, конец через 7 кадров после.",
+      "Добавь Effect > Stylize > Motion Tile. Output Width поставь 500, включи Mirror Edges."
+     ]
+    },
+    {
+     "title": "Прокрути кадр вбок",
+     "layer": "move1",
+     "how": [
+      "После Motion Tile добавь Effect > Distort > Transform.",
+      "Поставь ключи на Position. Меняется только первое число, второе остаётся 540.",
+      "Кадр уезжает ровно на две ширины, поэтому в конце картинка встаёт точно на место."
+     ],
+     "table": "move1"
+    },
+    {
+     "title": "Разгони середину",
+     "layer": "move1",
+     "how": [
+      "Выдели оба ключа и нажми F9.",
+      "Открой Graph Editor: Shift+F3. Сделай высокий пик в середине, ровно на ударе."
+     ],
+     "graph": true
+    },
+    {
+     "title": "Смажь по ходу движения",
+     "layer": "smear",
+     "how": [
+      "Создай ещё один корректирующий слой, выше переходов. Добавь Effect > Blur & Sharpen > Directional Blur.",
+      "Direction поставь 90: смаз пойдёт по горизонтали.",
+      "Поставь ключи на Blur Length по таблице. Если склейку всё ещё видно, подними середину до 120."
+     ],
+     "table": "smear"
+    },
+    {
+     "title": "Повтори на остальных ударах",
+     "layer": "move2",
+     "how": [
+      "Выдели слой «Переход 1» и нажми {mod}+D. Поставь копию серединой на второй удар, потом так же на третий.",
+      "Веди все переходы в одну сторону. Сменить направление можно один раз, на самом сильном ударе."
+     ]
+    },
+    {
+     "title": "Добавь свуши",
+     "layer": "music",
+     "how": [
+      "Поставь «Свуш короткий» на каждый переход, каждый раз другой номер.",
+      "Самое громкое место свуша должно попасть на склейку."
+     ]
+    },
+    {
+     "title": "Собери свою версию",
+     "layer": "s4",
+     "how": [
+      "Возьми 4 кадра, где камера движется в одну сторону.",
+      "Начни переход, когда камера уже разгоняется: он станет продолжением движения."
+     ]
+    }
+   ]
   },
   {
    "id": 5,
@@ -295,7 +1270,439 @@
    "guide": {
     "url": "https://www.youtube.com/watch?v=WKyKXJvh-FM",
     "author": "enger"
-   }
+   },
+   "ready": true,
+   "engine": 2,
+   "topic": "Эдиты с машинами",
+   "fps": 25,
+   "clips": [
+    {
+     "id": "drift",
+     "name": "Ночной дрифт в дыму",
+     "file": "Ночной дрифт.mp4",
+     "author": "Videas",
+     "page": "https://www.pexels.com/video/drift-car-performing-in-the-night-35099114/",
+     "url": "https://videos.pexels.com/video-files/35099114/14869803_1440_2560_32fps.mp4",
+     "preview": "https://videos.pexels.com/video-files/35099114/14869801_720_1280_32fps.mp4",
+     "bytes": 12500000,
+     "start": 1,
+     "focus": "50% 50%"
+    },
+    {
+     "id": "burn",
+     "name": "Бёрнаут",
+     "file": "Бёрнаут.mp4",
+     "author": "Bubble Media",
+     "page": "https://www.pexels.com/video/burnout-27974758/",
+     "url": "https://videos.pexels.com/video-files/27974758/12279598_1920_1080_60fps.mp4",
+     "preview": "https://videos.pexels.com/video-files/27974758/12279597_1280_720_60fps.mp4",
+     "bytes": 29900000,
+     "start": 1,
+     "focus": "50% 50%"
+    },
+    {
+     "id": "sport",
+     "name": "Спорткар на ночной улице",
+     "file": "Спорткар.mp4",
+     "author": "Pexels",
+     "page": "https://www.pexels.com/video/sports-car-at-night-13795953/",
+     "url": "https://videos.pexels.com/video-files/13795953/13795953-hd_1920_1080_30fps.mp4",
+     "preview": "https://videos.pexels.com/video-files/13795953/13795953-hd_1280_720_30fps.mp4",
+     "bytes": 2200000,
+     "start": 0.3,
+     "focus": "50% 50%"
+    }
+   ],
+   "about": "На ударе кадр трясёт, бьёт вперёд и слепит вспышкой.",
+   "hits": [
+    38,
+    75,
+    113
+   ],
+   "tail": 34,
+   "shots": [
+    {
+     "clip": "burn",
+     "at": [
+      -1,
+      0
+     ],
+     "start": 14.6,
+     "zoom": 1.6,
+     "focus": "30% 62%"
+    },
+    {
+     "clip": "sport",
+     "at": [
+      0,
+      0
+     ],
+     "start": 0.8,
+     "zoom": 1.1,
+     "focus": "50% 60%"
+    },
+    {
+     "clip": "drift",
+     "at": [
+      1,
+      0
+     ],
+     "start": 3,
+     "zoom": 1.6,
+     "focus": "53% 55%"
+    },
+    {
+     "clip": "sport",
+     "at": [
+      2,
+      0
+     ],
+     "start": 2,
+     "zoom": 1.7,
+     "focus": "45% 72%"
+    }
+   ],
+   "fx": [
+    {
+     "id": "shake",
+     "name": "Тряска",
+     "kind": "shake",
+     "prop": "shake",
+     "label": "Slider",
+     "keys": [
+      [
+       [
+        -1,
+        0
+       ],
+       0
+      ],
+      [
+       [
+        0,
+        -1
+       ],
+       0
+      ],
+      [
+       [
+        0,
+        0
+       ],
+       60
+      ],
+      [
+       [
+        0,
+        11
+       ],
+       0
+      ],
+      [
+       [
+        1,
+        -1
+       ],
+       0
+      ],
+      [
+       [
+        1,
+        0
+       ],
+       60
+      ],
+      [
+       [
+        1,
+        11
+       ],
+       0
+      ],
+      [
+       [
+        2,
+        -1
+       ],
+       0
+      ],
+      [
+       [
+        2,
+        0
+       ],
+       60
+      ],
+      [
+       [
+        2,
+        11
+       ],
+       0
+      ]
+     ]
+    },
+    {
+     "id": "punch",
+     "name": "Толчок",
+     "kind": "scale",
+     "prop": "scale",
+     "label": "Scale",
+     "keys": [
+      [
+       [
+        -1,
+        0
+       ],
+       100
+      ],
+      [
+       [
+        0,
+        -1
+       ],
+       100
+      ],
+      [
+       [
+        0,
+        0
+       ],
+       114
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       100
+      ],
+      [
+       [
+        1,
+        -1
+       ],
+       100
+      ],
+      [
+       [
+        1,
+        0
+       ],
+       114
+      ],
+      [
+       [
+        1,
+        8
+       ],
+       100
+      ],
+      [
+       [
+        2,
+        -1
+       ],
+       100
+      ],
+      [
+       [
+        2,
+        0
+       ],
+       114
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       100
+      ]
+     ],
+     "unit": "%"
+    },
+    {
+     "id": "flash",
+     "name": "Вспышка",
+     "kind": "flash",
+     "prop": "exposure",
+     "label": "Exposure",
+     "keys": [
+      [
+       [
+        -1,
+        0
+       ],
+       0
+      ],
+      [
+       [
+        0,
+        -1
+       ],
+       0
+      ],
+      [
+       [
+        0,
+        0
+       ],
+       2.5
+      ],
+      [
+       [
+        0,
+        5
+       ],
+       0
+      ],
+      [
+       [
+        1,
+        -1
+       ],
+       0
+      ],
+      [
+       [
+        1,
+        0
+       ],
+       2.5
+      ],
+      [
+       [
+        1,
+        5
+       ],
+       0
+      ],
+      [
+       [
+        2,
+        -1
+       ],
+       0
+      ],
+      [
+       [
+        2,
+        0
+       ],
+       2.5
+      ],
+      [
+       [
+        2,
+        5
+       ],
+       0
+      ]
+     ]
+    }
+   ],
+   "kinds": {
+    "shake": {
+     "name": "Slider Control и wiggle",
+     "text": "Ползунок задаёт силу тряски, выражение wiggle двигает кадр случайно в этих пределах.",
+     "where": "Effect > Expression Controls > Slider Control."
+    },
+    "scale": {
+     "name": "Transform, Scale",
+     "text": "Кадр появляется чуть крупнее и сразу садится на место. Глаз чувствует толчок в бит.",
+     "where": "Effect > Distort > Transform."
+    },
+    "flash": {
+     "name": "Exposure",
+     "text": "Короткая пересветка на ударе. Гаснет за несколько кадров.",
+     "where": "Effect > Color Correction > Exposure."
+    },
+    "shot": {
+     "name": "Кадр",
+     "text": "Кадр спокойный, камера почти стоит. Тогда удар заметен сильнее.",
+     "where": "Разрезать слой: Edit > Split Layer."
+    },
+    "marker": {
+     "name": "Маркеры",
+     "text": "Отмечают удары, чтобы склейки и ключи вставали точно в бит.",
+     "where": "Layer > Markers > Add Marker."
+    }
+   },
+   "steps": [
+    {
+     "title": "Отметь удары и поставь кадры",
+     "layer": "music",
+     "how": [
+      "Создай композицию 1920×1080, 25 кадров в секунду, длиной {len}.",
+      "{track}",
+      "Выдели слой музыки и поставь маркеры на ударах: {b1}, {b2} и {b3}. Команда: Layer > Markers > Add Marker.",
+      "Поставь четыре спокойных кадра, склейки на маркерах."
+     ]
+    },
+    {
+     "title": "Сделай ползунок тряски",
+     "layer": "shake",
+     "how": [
+      "Создай корректирующий слой и назови его «Тряска»: {mod}+{alt}+Y.",
+      "Добавь Effect > Expression Controls > Slider Control. Выдели эффект, нажми Return и переименуй в Shake.",
+      "Поставь ключи на Slider по таблице: на ударе 60, через несколько кадров 0."
+     ],
+     "table": "shake"
+    },
+    {
+     "title": "Подключи wiggle",
+     "layer": "shake",
+     "how": [
+      "На том же слое добавь Effect > Distort > Transform.",
+      "Зажми {alt} и щёлкни по секундомеру у Position. Впиши: wiggle(20, effect(\"Shake\")(1))",
+      "Первое число это частота: 20 рывков в секунду. Сила берётся из ползунка."
+     ]
+    },
+    {
+     "title": "Спрячь края",
+     "layer": "shake",
+     "how": [
+      "Перед Transform добавь Effect > Stylize > Motion Tile.",
+      "Поставь Output Width и Output Height по 120 и включи Mirror Edges. Чёрных полос по краям не будет."
+     ]
+    },
+    {
+     "title": "Добавь толчок",
+     "layer": "punch",
+     "how": [
+      "Создай второй корректирующий слой с Transform и поставь ключи на Scale по таблице.",
+      "Ключи возврата сгладь: Shift+F9."
+     ],
+     "table": "punch",
+     "graph": true
+    },
+    {
+     "title": "Добавь вспышку",
+     "layer": "flash",
+     "how": [
+      "Создай третий корректирующий слой. Добавь Effect > Color Correction > Exposure.",
+      "Ключи на Exposure стоят по таблице. Вспышка длиннее 5–6 кадров уже выглядит как брак."
+     ],
+     "table": "flash"
+    },
+    {
+     "title": "Положи удар в звук",
+     "layer": "music",
+     "how": [
+      "Поставь «Взрыв» на самый сильный удар и «Низкий том» на остальные.",
+      "Если звук спорит с басом трека, убавь его: нажми L и поменяй Audio Levels."
+     ]
+    },
+    {
+     "title": "Собери свою версию",
+     "layer": "s4",
+     "how": [
+      "Оставь полную силу только на дропе. На остальных ударах поставь Slider 15–25.",
+      "Если трясёт всё время, удар перестаёт чувствоваться."
+     ]
+    }
+   ]
   },
   {
    "id": 6,
@@ -303,11 +1710,958 @@
    "guide": {
     "url": "https://www.youtube.com/watch?v=XFeI5FoaKKg",
     "author": "FoxenDead"
-   }
+   },
+   "ready": true,
+   "engine": 2,
+   "topic": "Эдиты с машинами",
+   "fps": 25,
+   "clips": [
+    {
+     "id": "drift",
+     "name": "Ночной дрифт в дыму",
+     "file": "Ночной дрифт.mp4",
+     "author": "Videas",
+     "page": "https://www.pexels.com/video/drift-car-performing-in-the-night-35099114/",
+     "url": "https://videos.pexels.com/video-files/35099114/14869803_1440_2560_32fps.mp4",
+     "preview": "https://videos.pexels.com/video-files/35099114/14869801_720_1280_32fps.mp4",
+     "bytes": 12500000,
+     "start": 1,
+     "focus": "50% 50%"
+    },
+    {
+     "id": "burn",
+     "name": "Бёрнаут",
+     "file": "Бёрнаут.mp4",
+     "author": "Bubble Media",
+     "page": "https://www.pexels.com/video/burnout-27974758/",
+     "url": "https://videos.pexels.com/video-files/27974758/12279598_1920_1080_60fps.mp4",
+     "preview": "https://videos.pexels.com/video-files/27974758/12279597_1280_720_60fps.mp4",
+     "bytes": 29900000,
+     "start": 1,
+     "focus": "50% 50%"
+    },
+    {
+     "id": "sport",
+     "name": "Спорткар на ночной улице",
+     "file": "Спорткар.mp4",
+     "author": "Pexels",
+     "page": "https://www.pexels.com/video/sports-car-at-night-13795953/",
+     "url": "https://videos.pexels.com/video-files/13795953/13795953-hd_1920_1080_30fps.mp4",
+     "preview": "https://videos.pexels.com/video-files/13795953/13795953-hd_1280_720_30fps.mp4",
+     "bytes": 2200000,
+     "start": 0.3,
+     "focus": "50% 50%"
+    }
+   ],
+   "about": "Тёмные тени, холодный фон и тёплый свет фар.",
+   "hits": [
+    38,
+    88,
+    125
+   ],
+   "tail": 40,
+   "shots": [
+    {
+     "clip": "burn",
+     "at": [
+      -1,
+      0
+     ],
+     "start": 7.2,
+     "zoom": 1.5,
+     "focus": "30% 62%"
+    },
+    {
+     "clip": "sport",
+     "at": [
+      1,
+      0
+     ],
+     "start": 0.8,
+     "zoom": 1
+    },
+    {
+     "clip": "drift",
+     "at": [
+      2,
+      0
+     ],
+     "start": 2.6,
+     "zoom": 1.4,
+     "focus": "55% 54%"
+    }
+   ],
+   "fx": [
+    {
+     "id": "grade",
+     "name": "Цвет",
+     "kind": "grade",
+     "prop": "grade",
+     "label": "Opacity",
+     "keys": [
+      [
+       [
+        -1,
+        0
+       ],
+       0
+      ],
+      [
+       [
+        0,
+        -1
+       ],
+       0
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       100
+      ],
+      [
+       [
+        3,
+        0
+       ],
+       100
+      ]
+     ],
+     "unit": "%"
+    },
+    {
+     "id": "vignette",
+     "name": "Виньетка",
+     "kind": "vignette",
+     "prop": "vignette",
+     "label": "Amount",
+     "keys": [
+      [
+       [
+        -1,
+        0
+       ],
+       0
+      ],
+      [
+       [
+        0,
+        -1
+       ],
+       0
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       -2
+      ],
+      [
+       [
+        3,
+        0
+       ],
+       -2
+      ]
+     ]
+    }
+   ],
+   "kinds": {
+    "grade": {
+     "name": "Lumetri Color",
+     "text": "Тёмная картинка, холодные тени и тёплый свет. В примере цвет включается на первом ударе, чтобы была видна разница.",
+     "where": "Effect > Color Correction > Lumetri Color."
+    },
+    "vignette": {
+     "name": "Vignette",
+     "text": "Затемняет края, и взгляд остаётся на машине.",
+     "where": "Lumetri Color > Vignette."
+    },
+    "shot": {
+     "name": "Кадр",
+     "text": "Три кадра сняты в разных местах. Общий цвет делает из них один ролик.",
+     "where": "Разрезать слой: Edit > Split Layer."
+    },
+    "marker": {
+     "name": "Маркеры",
+     "text": "Отмечают удары, чтобы склейки и ключи вставали точно в бит.",
+     "where": "Layer > Markers > Add Marker."
+    }
+   },
+   "steps": [
+    {
+     "title": "Поставь кадры",
+     "layer": "s1",
+     "how": [
+      "Создай композицию 1920×1080, 25 кадров в секунду, длиной {len}.",
+      "{track}",
+      "Первый кадр идёт с начала, второй с {c2}, третий с {c3}."
+     ]
+    },
+    {
+     "title": "Сделай картинку темнее",
+     "layer": "grade",
+     "how": [
+      "Создай корректирующий слой над всеми кадрами: {mod}+{alt}+Y. Добавь Effect > Color Correction > Lumetri Color.",
+      "Открой Basic Correction: Exposure −0,5, Contrast 30, Highlights −40, Shadows −15.",
+      "Детали в тенях должны остаться видны. Если всё слилось в чёрное, верни Shadows к нулю."
+     ]
+    },
+    {
+     "title": "Остуди тени",
+     "layer": "grade",
+     "how": [
+      "В Basic Correction поставь Temperature −15 и Saturation 80.",
+      "Открой Creative. Shadow Tint сдвинь к сине-зелёному, Highlight Tint к оранжевому, совсем немного."
+     ]
+    },
+    {
+     "title": "Подними контраст кривой",
+     "layer": "grade",
+     "how": [
+      "Открой Curves > RGB Curves. Нижнюю треть кривой опусти, верхнюю чуть подними: получится мягкая буква S."
+     ]
+    },
+    {
+     "title": "Затемни края",
+     "layer": "vignette",
+     "how": [
+      "Открой Vignette: Amount −2, Midpoint 40, Feather 60.",
+      "Если виньетку видно сразу, её слишком много. Верни Amount к −1."
+     ]
+    },
+    {
+     "title": "Подгони кадры друг к другу",
+     "layer": "s2",
+     "how": [
+      "Поставь ползунок на склейку и переключай кадры туда-сюда.",
+      "Светлый кадр подправь отдельным Lumetri на самом клипе, под общим слоем.",
+      "Сравнивай по асфальту и чёрной резине: в соседних кадрах они должны быть одинаково тёмными."
+     ]
+    },
+    {
+     "title": "Покажи до и после",
+     "layer": "grade",
+     "how": [
+      "Хочешь как в примере? Поставь ключи на Opacity корректирующего слоя: 0 до удара, 100 через несколько кадров после."
+     ],
+     "table": "grade"
+    },
+    {
+     "title": "Собери свою версию",
+     "layer": "s3",
+     "how": [
+      "Возьми 3 ночных кадра и 1 дневной. Сделай так, чтобы дневной не выбивался.",
+      "Сохрани настройки: выдели Lumetri Color и выбери Animation > Save Animation Preset."
+     ]
+    }
+   ]
   },
   {
    "id": 7,
-   "title": "Проект: эдит с машиной"
+   "title": "Проект: эдит с машиной",
+   "ready": true,
+   "engine": 2,
+   "topic": "Эдиты с машинами",
+   "fps": 25,
+   "clips": [
+    {
+     "id": "drift",
+     "name": "Ночной дрифт в дыму",
+     "file": "Ночной дрифт.mp4",
+     "author": "Videas",
+     "page": "https://www.pexels.com/video/drift-car-performing-in-the-night-35099114/",
+     "url": "https://videos.pexels.com/video-files/35099114/14869803_1440_2560_32fps.mp4",
+     "preview": "https://videos.pexels.com/video-files/35099114/14869801_720_1280_32fps.mp4",
+     "bytes": 12500000,
+     "start": 1,
+     "focus": "50% 50%"
+    },
+    {
+     "id": "burn",
+     "name": "Бёрнаут",
+     "file": "Бёрнаут.mp4",
+     "author": "Bubble Media",
+     "page": "https://www.pexels.com/video/burnout-27974758/",
+     "url": "https://videos.pexels.com/video-files/27974758/12279598_1920_1080_60fps.mp4",
+     "preview": "https://videos.pexels.com/video-files/27974758/12279597_1280_720_60fps.mp4",
+     "bytes": 29900000,
+     "start": 1,
+     "focus": "50% 50%"
+    },
+    {
+     "id": "sport",
+     "name": "Спорткар на ночной улице",
+     "file": "Спорткар.mp4",
+     "author": "Pexels",
+     "page": "https://www.pexels.com/video/sports-car-at-night-13795953/",
+     "url": "https://videos.pexels.com/video-files/13795953/13795953-hd_1920_1080_30fps.mp4",
+     "preview": "https://videos.pexels.com/video-files/13795953/13795953-hd_1280_720_30fps.mp4",
+     "bytes": 2200000,
+     "start": 0.3,
+     "focus": "50% 50%"
+    }
+   ],
+   "about": "Собираем всё вместе: вступление, разгон, дроп и концовка.",
+   "hits": [
+    50,
+    100,
+    125,
+    150,
+    175,
+    200
+   ],
+   "tail": 50,
+   "shots": [
+    {
+     "clip": "sport",
+     "at": [
+      -1,
+      0
+     ],
+     "start": 0.2,
+     "zoom": 2.4,
+     "focus": "36% 66%"
+    },
+    {
+     "clip": "drift",
+     "at": [
+      0,
+      0
+     ],
+     "start": 1.4,
+     "zoom": 1.3,
+     "focus": "55% 54%"
+    },
+    {
+     "clip": "sport",
+     "at": [
+      1,
+      0
+     ],
+     "start": 0.8,
+     "zoom": 1
+    },
+    {
+     "clip": "burn",
+     "at": [
+      2,
+      0
+     ],
+     "start": 7.2,
+     "zoom": 1.7,
+     "focus": "30% 62%"
+    },
+    {
+     "clip": "sport",
+     "at": [
+      3,
+      0
+     ],
+     "start": 1.8,
+     "zoom": 2.6,
+     "focus": "10% 92%"
+    },
+    {
+     "clip": "drift",
+     "at": [
+      3,
+      0.5
+     ],
+     "start": 3.6,
+     "zoom": 2.2,
+     "focus": "52% 55%"
+    },
+    {
+     "clip": "burn",
+     "at": [
+      4,
+      0
+     ],
+     "start": 15,
+     "zoom": 1.9,
+     "focus": "33% 64%"
+    },
+    {
+     "clip": "sport",
+     "at": [
+      4,
+      0.5
+     ],
+     "start": 2.6,
+     "zoom": 2.4,
+     "focus": "100% 78%"
+    },
+    {
+     "clip": "drift",
+     "at": [
+      5,
+      0
+     ],
+     "start": 5.6,
+     "zoom": 1.2,
+     "focus": "55% 54%"
+    }
+   ],
+   "speed": [
+    [
+     [
+      -1,
+      0
+     ],
+     40
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     60
+    ],
+    [
+     [
+      0,
+      0.6
+     ],
+     100
+    ],
+    [
+     [
+      1,
+      -5
+     ],
+     400
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     25
+    ],
+    [
+     [
+      1,
+      0.6
+     ],
+     40
+    ],
+    [
+     [
+      2,
+      0
+     ],
+     200
+    ],
+    [
+     [
+      3,
+      0
+     ],
+     110
+    ],
+    [
+     [
+      4,
+      0
+     ],
+     130
+    ],
+    [
+     [
+      5,
+      0
+     ],
+     120
+    ],
+    [
+     [
+      6,
+      0
+     ],
+     40
+    ]
+   ],
+   "fx": [
+    {
+     "id": "grade",
+     "name": "Цвет",
+     "kind": "grade",
+     "prop": "grade",
+     "label": "Opacity",
+     "keys": [
+      [
+       [
+        -1,
+        0
+       ],
+       100
+      ],
+      [
+       [
+        6,
+        0
+       ],
+       100
+      ]
+     ],
+     "unit": "%"
+    },
+    {
+     "id": "vignette",
+     "name": "Виньетка",
+     "kind": "vignette",
+     "prop": "vignette",
+     "label": "Amount",
+     "keys": [
+      [
+       [
+        -1,
+        0
+       ],
+       -2
+      ],
+      [
+       [
+        6,
+        0
+       ],
+       -2
+      ]
+     ]
+    },
+    {
+     "id": "smear",
+     "name": "Смаз",
+     "kind": "blur",
+     "prop": "blur",
+     "label": "Blur Length",
+     "keys": [
+      [
+       [
+        -1,
+        0
+       ],
+       0
+      ],
+      [
+       [
+        2,
+        -7
+       ],
+       0
+      ],
+      [
+       [
+        2,
+        0
+       ],
+       60
+      ],
+      [
+       [
+        2,
+        7
+       ],
+       0
+      ],
+      [
+       [
+        4,
+        -7
+       ],
+       0
+      ],
+      [
+       [
+        4,
+        0
+       ],
+       60
+      ],
+      [
+       [
+        4,
+        7
+       ],
+       0
+      ]
+     ]
+    },
+    {
+     "id": "move1",
+     "name": "Переход 1",
+     "kind": "move",
+     "prop": "position",
+     "label": "Position X",
+     "keys": [
+      [
+       [
+        2,
+        -7
+       ],
+       960
+      ],
+      [
+       [
+        2,
+        7
+       ],
+       -2880
+      ]
+     ],
+     "short": true
+    },
+    {
+     "id": "move2",
+     "name": "Переход 2",
+     "kind": "move",
+     "prop": "position",
+     "label": "Position X",
+     "keys": [
+      [
+       [
+        4,
+        -7
+       ],
+       960
+      ],
+      [
+       [
+        4,
+        7
+       ],
+       -2880
+      ]
+     ],
+     "short": true
+    },
+    {
+     "id": "shake",
+     "name": "Тряска",
+     "kind": "shake",
+     "prop": "shake",
+     "label": "Slider",
+     "keys": [
+      [
+       [
+        -1,
+        0
+       ],
+       0
+      ],
+      [
+       [
+        1,
+        -1
+       ],
+       0
+      ],
+      [
+       [
+        1,
+        0
+       ],
+       70
+      ],
+      [
+       [
+        1,
+        13
+       ],
+       0
+      ],
+      [
+       [
+        3,
+        -1
+       ],
+       0
+      ],
+      [
+       [
+        3,
+        0
+       ],
+       25
+      ],
+      [
+       [
+        3,
+        8
+       ],
+       0
+      ],
+      [
+       [
+        5,
+        -1
+       ],
+       0
+      ],
+      [
+       [
+        5,
+        0
+       ],
+       40
+      ],
+      [
+       [
+        5,
+        10
+       ],
+       0
+      ]
+     ]
+    },
+    {
+     "id": "punch",
+     "name": "Толчок",
+     "kind": "scale",
+     "prop": "scale",
+     "label": "Scale",
+     "keys": [
+      [
+       [
+        -1,
+        0
+       ],
+       100
+      ],
+      [
+       [
+        1,
+        -1
+       ],
+       100
+      ],
+      [
+       [
+        1,
+        0
+       ],
+       116
+      ],
+      [
+       [
+        1,
+        10
+       ],
+       100
+      ],
+      [
+       [
+        3,
+        -1
+       ],
+       100
+      ],
+      [
+       [
+        3,
+        0
+       ],
+       107
+      ],
+      [
+       [
+        3,
+        6
+       ],
+       100
+      ],
+      [
+       [
+        5,
+        -1
+       ],
+       100
+      ],
+      [
+       [
+        5,
+        0
+       ],
+       110
+      ],
+      [
+       [
+        5,
+        8
+       ],
+       100
+      ]
+     ],
+     "unit": "%"
+    },
+    {
+     "id": "flash",
+     "name": "Вспышка",
+     "kind": "flash",
+     "prop": "exposure",
+     "label": "Exposure",
+     "keys": [
+      [
+       [
+        -1,
+        0
+       ],
+       0
+      ],
+      [
+       [
+        1,
+        -1
+       ],
+       0
+      ],
+      [
+       [
+        1,
+        0
+       ],
+       3
+      ],
+      [
+       [
+        1,
+        6
+       ],
+       0
+      ],
+      [
+       [
+        6,
+        0
+       ],
+       0
+      ]
+     ]
+    }
+   ],
+   "kinds": {
+    "grade": {
+     "name": "Lumetri Color",
+     "text": "Общий цвет на весь ролик: тёмная картинка, холодные тени, тёплый свет.",
+     "where": "Effect > Color Correction > Lumetri Color."
+    },
+    "vignette": {
+     "name": "Vignette",
+     "text": "Затемняет края, и взгляд остаётся на машине.",
+     "where": "Lumetri Color > Vignette."
+    },
+    "blur": {
+     "name": "Directional Blur",
+     "text": "Смазывает кадр вдоль движения и прячет склейку.",
+     "where": "Effect > Blur & Sharpen > Directional Blur."
+    },
+    "move": {
+     "name": "Motion Tile и Transform",
+     "text": "Motion Tile достраивает отражённые копии кадра по бокам, Transform быстро прокручивает их. На середине пути под эффектом меняется кадр.",
+     "where": "Effect > Stylize > Motion Tile. Effect > Distort > Transform."
+    },
+    "shake": {
+     "name": "Slider Control и wiggle",
+     "text": "Ползунок задаёт силу тряски, выражение wiggle двигает кадр случайно в этих пределах.",
+     "where": "Effect > Expression Controls > Slider Control."
+    },
+    "scale": {
+     "name": "Transform, Scale",
+     "text": "Кадр появляется чуть крупнее и сразу садится на место. Глаз чувствует толчок в бит.",
+     "where": "Effect > Distort > Transform."
+    },
+    "flash": {
+     "name": "Exposure",
+     "text": "Короткая пересветка на ударе. Гаснет за несколько кадров.",
+     "where": "Effect > Color Correction > Exposure."
+    },
+    "shot": {
+     "name": "Time Remap",
+     "text": "Меняет скорость внутри клипа. Чем выше линия на графике, тем быстрее движение.",
+     "where": "Layer > Time > Enable Time Remapping."
+    },
+    "marker": {
+     "name": "Маркеры",
+     "text": "Первый удар начинает ролик, второй это дроп. Дальше кадры меняются чаще.",
+     "where": "Layer > Markers > Add Marker."
+    }
+   },
+   "steps": [
+    {
+     "title": "Выбери трек и отметь удары",
+     "layer": "music",
+     "how": [
+      "Создай композицию 1920×1080, 25 кадров в секунду, длиной {len}.",
+      "{track}",
+      "Выдели слой музыки и поставь маркеры на ударах: {b1}, {b2}, {b3}, {b4}, {b5} и {b6}. Команда: Layer > Markers > Add Marker.",
+      "Второй маркер это дроп: самый сильный удар. До него вступление, после него быстрый монтаж."
+     ]
+    },
+    {
+     "title": "Собери черновик без эффектов",
+     "layer": "s1",
+     "how": [
+      "Разложи 9 кадров встык. Склейки: {c2}, {c3}, {c4}, {c5}, {c6}, {c7}, {c8} и {c9}.",
+      "До дропа два длинных кадра. После дропа короткие, общий план чередуется с деталью.",
+      "Посмотри черновик целиком. Слабые кадры замени сейчас, потом это дольше."
+     ]
+    },
+    {
+     "title": "Разгони кадр перед дропом",
+     "layer": "s2",
+     "how": [
+      "Включи Time Remap: {mod}+{alt}+T. Скорость растёт до 400% и обрывается на дропе.",
+      "Ключи стоят в таблице. Сгладь их, как в уроке 3."
+     ],
+     "remap": true,
+     "graph": true
+    },
+    {
+     "title": "Ударь на дропе",
+     "layer": "shake",
+     "how": [
+      "Возьми тряску, толчок и вспышку из урока 5. Полная сила только на дропе, {b2}.",
+      "На четвёртом и шестом ударах поставь тряску слабее."
+     ],
+     "table": "shake"
+    },
+    {
+     "title": "Добавь два перехода",
+     "layer": "move1",
+     "how": [
+      "Скопируй слой перехода из урока 4 и поставь его на {b3} и {b5}.",
+      "Остальные склейки оставь обычными: если переходов много, они перестают работать."
+     ]
+    },
+    {
+     "title": "Приведи всё к одному цвету",
+     "layer": "grade",
+     "how": [
+      "Положи сверху корректирующий слой с Lumetri из урока 6.",
+      "Тряску, переходы и вспышку держи под ним."
+     ]
+    },
+    {
+     "title": "Собери звук",
+     "layer": "music",
+     "how": [
+      "Поставь «Дверь машины» в начало, «Взрыв» на дроп и «Свуш короткий» на два перехода.",
+      "За полсекунды до дропа убавь музыку почти до тишины: удар покажется громче."
+     ]
+    },
+    {
+     "title": "Проверь и отправь на экспорт",
+     "layer": "s9",
+     "how": [
+      "Посмотри ролик на телефоне: там видно, хватает ли света и не мельчит ли монтаж.",
+      "Для TikTok сделай вторую композицию 1080×1920 и положи в неё ролик. Сдвинь каждый кадр так, чтобы машина была в центре.",
+      "Экспорт: Composition > Add to Adobe Media Encoder Queue, формат H.264."
+     ]
+    }
+   ]
   },
   {
    "id": 8,
